@@ -1,0 +1,17 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "获取A股分钟数据",
+            "type": "shell",
+            "command": "python utils/data_loader.py",
+            "problemMatcher": []
+        },
+        {
+            "label": "运行回测",
+            "type": "shell",
+            "command": "python main.py",
+            "problemMatcher": []
+        }
+    ]
+}

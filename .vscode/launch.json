@@ -1,0 +1,42 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+
+        {
+            "name": "当前文件",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}:PYTHONPATH",
+                "API_KEY": "your_api_key"
+            }
+        },
+        // {
+        //     "name": "Run main.py 回测",
+        //     "type": "python",
+        //     "request": "launch",
+        //     "program": "${workspaceFolder}/main.py",
+        //     "console": "integratedTerminal",
+        //     "justMyCode": true,
+        //     "args": []
+        // },
+        // {
+        //     "name": "运行单策略回测",
+        //     "type": "python",
+        //     "request": "launch",
+        //     "program": "${workspaceFolder}/backtest/backtest_intraday_sma.py",
+        //     "console": "integratedTerminal"
+        // },
+        // {
+        //     "name": "Jupyter Notebook 调试",
+        //     "type": "python",
+        //     "request": "launch",
+        //     "module": "ipykernel_launcher",
+        //     "args": [
+        //         "-f", "${file}"
+        //     ]
+        // }
+    ]
+}

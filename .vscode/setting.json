@@ -1,0 +1,32 @@
+{
+    // ==== Python 解释器路径 ====
+    // 建议先在终端运行 `which python` 或 `conda env list` 确认路径
+    "python.defaultInterpreterPath": "~/miniconda3/envs/CQuant/bin/python",
+
+    // ==== 代码风格 ====
+    "python.formatting.provider": "black",          // 使用 Black 格式化
+    "editor.formatOnSave": true,                    // 保存时自动格式化
+    "editor.codeActionsOnSave": {
+        "source.organizeImports": true               // 保存时自动整理 import
+    },
+
+    // ==== 代码检查 ====
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "python.linting.flake8Enabled": false,
+
+    // ==== Jupyter 支持 ====
+    "jupyter.askForKernelRestart": false,
+    "jupyter.kernelFilter": [ "Python 3" ],
+
+    // ==== 终端配置 ====
+    "terminal.integrated.env.osx": {
+        "PYTHONPATH": "${workspaceFolder}"
+    },
+    "terminal.integrated.env.windows": {
+        "PYTHONPATH": "${workspaceFolder}"
+    },
+    "terminal.integrated.env.linux": {
+        "PYTHONPATH": "${workspaceFolder}"
+    }
+}
